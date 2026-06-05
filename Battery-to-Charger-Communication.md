@@ -1,0 +1,34 @@
+These are the messages sent between the charger and battery when the battery is connected and active.
+
+# Initial Handshake
+
+The charger sends a reset pulse periodically to check if there is a battery connected. If a battery is connected and sees the reset pulse, it then sends back a message containing some information such as battery pack charge current, and a checksum value that is determined by the thermistor reading inside the battery. 
+
+### Example Charging Start Handshake
+
+<img width="1117" height="701" alt="image" src="https://github.com/user-attachments/assets/7e2735e4-8e9b-443a-a11e-1ba5d1cedb48" />
+
+The smaller pulses in this image are from the battery and the larger ones from the charger. There is an initial reset pulse after which the battery sends some info followed by the charger and the battery again before charging starts. 
+
+In normal operation the pulse amplitudes for the battery and charger are the same. The above photo was accomplished by placing a resistor in the signal path to the battery, as can be seen below. The yellow alligator clip is the charger connection, the white is the battery, and the black was used to measure the signals on an oscilloscope.
+
+
+<img width="1000" height="800" alt="IMG_9620" src="https://github.com/user-attachments/assets/37135b42-d47f-4865-897c-07ccee129ac9" />
+
+
+# Post Handshake Protocol
+After this initial handshake is completed twice, the charger begins charging and the communication becomes very simple with only a few possible states. After the initial handshake, the battery is the only one that pulls the signal bus low and the charger just listens on the bus.
+
+### Charging Message
+
+The first state is the charging signal which consists of a 50% duty cycle square wave with a 20ms period. This signal is sent until the battery is fully charged, or it hits an error state. An example signal can be seen below:
+
+<img width="899" height="575" alt="image" src="https://github.com/user-attachments/assets/7582798d-5786-47af-b14f-d9420b023594" />
+
+### Charging Error Messages
+
+**Pack out of temperature window:**
+
+This error occurs if the battery is too hot or cold. The battery changes the square wave to a 25% duty cycle consisting of 10ms high and 30ms low per 40ms period.
+
+<img width="1148" height="479" alt="image" src="https://github.com/user-attachments/assets/884105b1-b787-4415-b5b8-f733a604e993" />
