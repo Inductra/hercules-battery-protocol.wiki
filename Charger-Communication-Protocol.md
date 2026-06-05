@@ -14,9 +14,14 @@ In normal operation the pulse amplitudes for the battery and charger are the sam
 
 <img width="1000" height="800" alt="IMG_9620" src="https://github.com/user-attachments/assets/37135b42-d47f-4865-897c-07ccee129ac9" />
 
-### Thermistor reading
+### Thermistor Reading
 
 The thermistor value is sent as a raw unsigned ADC value from the battery in the initial handshake. When using a tool the value is located in the same position in the message but is sent as a signed integer. When plugged into the charger the battery switches and will continue to send the unsigned version during the initial handshake until plugged into a tool.
+
+This is an example message. Ignoring the first 0 in the message (which is an artifact from reading the signal incorrectly) this message consists of the blue and green parts with the 11 in-between being constant.
+
+<img width="632" height="80" alt="Thermistor" src="https://github.com/user-attachments/assets/9dca8cf3-2a4d-46b2-841a-d3cf22bb603b" />
+
 
 ### Thermistor Checksum
 
