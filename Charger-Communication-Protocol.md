@@ -10,6 +10,17 @@ The charger sends a reset pulse periodically to check if there is a battery conn
 
 The smaller pulses in this image are from the battery and the larger ones from the charger. There is an initial reset pulse after which the battery sends some info followed by the charger and the battery again before charging starts. 
 
+Within this initial handshake, the charge current (or possibly battery type) is identified with a high pulse of a specific duration. See the table below for details. 
+| Capacity           | Unique ID | Pack standard charge current (A) | Pack max charge current (A) | Cell model     | Cell brand | Tested?   |
+| ------------------ | --------- | -------------------------------- | --------------------------= | -------------- | ---------- | --------- |
+| 2Ah                | 250       | Unknown                          | Unknown                     | Unknown        | HighStar?  | TRUE      |
+| 2.5Ah Discontinued | 250       | 1.25                             | 4                           | INR18650-25R   | Samsung    | FALSE     |
+| 4Ah                | 800       | 2                                | 6                           | INR21700-40T   | Samsung    | TRUE      |
+| 5Ah Discontinued   | 450       | 2.5                              | 8                           | INR18650-25R   | Samsung    | FALSE     |
+| 5Ah                | 450       | 2.5                              | 8                           | ISR-18650-2500 | HighStar   | TRUE      |
+| 8Ah                | 800       | 4                                | 12                          | INR21700-40T   | Samsung    | FALSE     |
+| 12Ah               | 1200      | 6                                | 18                          | INR21700-40T   | Samsung    | TRUE      |
+
 In normal operation the pulse amplitudes for the battery and charger are the same. The above photo was accomplished by placing a resistor in the signal path to the battery, as can be seen below. The yellow alligator clip is the charger connection, the white is the battery, and the black was used to measure the signals on an oscilloscope.
 
 
