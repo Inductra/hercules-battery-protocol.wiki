@@ -9,7 +9,7 @@ This wiki describes the communication protocol for Harbor Freight Hercules 20V b
 
 [Tool Schematics](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Tool-Schematics)
 
-Tool Communication Protocol
+[Tool Communication Protocol](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Tool-to-Charger-Communication)
 
 
 # Disclaimer
