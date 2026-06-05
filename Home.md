@@ -5,11 +5,11 @@ This wiki describes the communication protocol for Harbor Freight Hercules 20V b
 ### There are 4 sections on this wiki which can be found below:
 [Battery Pinouts and Schematics](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Battery-Pinouts-and-Schematics)
 
-[Charger Communication Procotol](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Battery-to-Charger-Communication)
+[Charger Communication Procotol](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Charger-Communication-Protocol)
 
 [Tool and Charger Schematics](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Tool-Schematics)
 
-[Tool Communication Protocol](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Battery-to-Tool-Communication)
+[Tool Communication Protocol](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Tool-Communication-Protocol)
 
 
 # Disclaimer
