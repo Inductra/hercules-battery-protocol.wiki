@@ -1,6 +1,6 @@
 ### Communication Bus Circutry
 
-<img width="370" height="310" alt="image" src="https://github.com/user-attachments/assets/ec2bda98-efdf-43e2-9258-537a421b0e9d" />
+<img width="340" height="309" alt="image" src="https://github.com/user-attachments/assets/1b25c619-9eb5-43dd-97d5-cd898fe8ff14" />
 
 The communication circuit, seen in the schematic above, is mainly based around the tool but the charger works very similarly. 
 
