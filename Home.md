@@ -3,7 +3,7 @@
 This wiki describes the communication protocol for Harbor Freight Hercules 20V batteries. This is updated as new information is found.
 
 ### There are 4 sections on this wiki which can be found below:
-[Battery Pinouts and Schematics](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Battery-Pinout-and-Schematics)
+[Battery Pinout and Schematics](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Battery-Pinout-and-Schematics)
 
 [Charger Communication Procotol](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Charger-Communication-Protocol)
 
