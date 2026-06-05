@@ -1,5 +1,3 @@
-These are the messages sent between the charger and battery when the battery is connected and active.
-
 # Initial Handshake
 
 The charger sends a reset pulse periodically to check if there is a battery connected. If a battery is connected and sees the reset pulse, it then sends back a message containing some information such as battery pack charge current, and a checksum value that is determined by the thermistor reading inside the battery. 
