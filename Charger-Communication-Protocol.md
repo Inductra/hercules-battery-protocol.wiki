@@ -17,7 +17,8 @@ In normal operation the pulse amplitudes for the battery and charger are the sam
 <img width="1000" height="800" alt="IMG_9620" src="https://github.com/user-attachments/assets/37135b42-d47f-4865-897c-07ccee129ac9" />
  
  
-Within this initial handshake, the charge current (or possibly battery type) is identified with a high pulse of a specific duration. See the table below for details. 
+Within this initial handshake, the charge current (or possibly battery type) is identified with a high pulse of a specific duration. See the table below for details. Currents are derived from Cell datasheets and the _Tested?_ column indicates if the Unique ID was verified by reading the value from a physical battery or if it is an educated guess.
+
 | Capacity           | Unique ID | Pack standard charge current (A) | Pack max charge current (A) | Cell model     | Cell brand | Tested?   |
 | ------------------ | --------- | -------------------------------- | --------------------------- | -------------- | ---------- | --------- |
 | 2Ah                | 250       | Unknown                          | Unknown                     | Unknown        | HighStar?  | TRUE      |
