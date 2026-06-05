@@ -1,3 +1,15 @@
-Welcome to the hercules-battery-protocol wiki!
+# Welcome to the hercules-battery-protocol wiki!
+
+This wiki describes the communication protocol for Harbor Freight Hercules 20V batteries. This is updated as new information is found.
+
+### There are 3 sections on this wiki which can be found below:
+Battery Pinouts
+
+[Charger Communication Procotol](https://github.com/Inductra-LLC/hercules-battery-protocol/wiki/Battery-to-Charger-Communication)
+
+Tool Communication Protocol
+
+
+# Disclaimer
 
 This is an UNOFFICIAL implementation which is not in any way endorsed, supported or affiliated with Harbor Freight Tools. Use at your own risk.
