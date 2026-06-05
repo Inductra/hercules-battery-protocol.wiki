@@ -29,7 +29,12 @@ There is a checksum that is sent from the charger dependent on the thermistor AD
  
 ### Battery Model Identification
 
-Within this initial handshake, the battery model is identified with a high pulse of a specific duration. See the table below for details. Currents are derived from cell datasheets and the _Tested?_ column indicates if the _Unique ID_ was verified by reading the value from a physical battery, or if it is an educated guess.
+Within this initial handshake, the battery model is identified as the first part of the message. Directly following the reset pulse sent by the charger, the battery ID can be found by measuring the duration of the initial high signal in microseconds.
+
+<img width="1170" height="963" alt="image" src="https://github.com/user-attachments/assets/4415d586-002b-4110-bc86-eed640ed4888" />
+
+
+The table below shows the Unique IDs in microseconds that each battery produces. Currents are derived from cell datasheets and the _Tested?_ column indicates if the _Unique ID_ was verified by reading the value from a physical battery, or if it is an educated guess. It is also possible that these values are some sort of charge current rate when divided by 10, although that has not been verified.
 
 | Capacity           | Unique ID | Pack standard charge current (A) | Pack max charge current (A) | Cell model     | Cell brand | Tested?   |
 | ------------------ | --------- | -------------------------------- | --------------------------- | -------------- | ---------- | --------- |
