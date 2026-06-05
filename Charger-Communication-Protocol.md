@@ -15,7 +15,14 @@ In normal operation the pulse amplitudes for the battery and charger are the sam
 
 
 <img width="1000" height="800" alt="IMG_9620" src="https://github.com/user-attachments/assets/37135b42-d47f-4865-897c-07ccee129ac9" />
- 
+
+### Thermistor reading
+
+The thermistor value is sent as a raw unsigned ADC value from the battery in the initial handshake. When using a tool the value is located in the same position in the message but is sent as a signed integer. When plugged into the charger the battery switches and will continue to send the unsigned version during the initial handshake until plugged into a tool.
+
+### Thermistor Checksum
+
+There is a checksum that is sent from the charger dependent on the thermistor ADC value which is sent in the initial message from the battery after the reset pulse. If the value does not match what the battery is expecting it prevents charging.
  
 ### Battery Model Identification
 
@@ -40,6 +47,13 @@ After this initial handshake is completed twice, the charger begins charging and
 The first state is the charging signal which consists of a 50% duty cycle square wave with a 20ms period. This signal is sent until the battery is fully charged, or it hits an error state. An example signal can be seen below:
 
 <img width="899" height="575" alt="image" src="https://github.com/user-attachments/assets/7582798d-5786-47af-b14f-d9420b023594" />
+
+### Charged Message
+
+Once the pack is done charging, it sends back this message which is a square wave with 10ms high and 20ms low pulses over a 30ms period.
+
+<img width="891" height="615" alt="image" src="https://github.com/user-attachments/assets/31f3a8b9-7819-45f8-8ebc-cf5c0b30d4ae" />
+
 
 ### Charging Error Messages
 
