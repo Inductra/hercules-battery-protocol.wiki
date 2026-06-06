@@ -6,26 +6,27 @@ The charger sends a pulse periodically to initiate communication with a battery.
 
 <img width="1117" height="701" alt="image" src="https://github.com/user-attachments/assets/7e2735e4-8e9b-443a-a11e-1ba5d1cedb48" />
 
-The smaller pulses in this image are from the battery and the larger ones from the charger. There is an initial reset pulse after which the battery sends some info followed by the charger and the battery again before charging starts. 
-
+The vertically shorter pulses in this image are from the battery and the vertically taller ones are from the charger. There is an initial pulse of around 1500 µs from the charger and the sequence is as follows:
+1. The battery sends 20 bits.
+2. The charger sends 20 bits back.
+3. The battery sends 20 bits.
+4. The battery enters a mode where it sends back charging status.
 
 In normal operation the pulse amplitudes for the battery and charger are the same. The above photo was accomplished by placing a resistor in the signal path to the battery, as can be seen below. The yellow alligator clip is the charger connection, the white is the battery, and the black was used to measure the signals on an oscilloscope.
-
 
 <img width="1000" height="800" alt="IMG_9620" src="https://github.com/user-attachments/assets/37135b42-d47f-4865-897c-07ccee129ac9" />
 
 ### Thermistor Reading
 
-The thermistor value is sent as a raw unsigned ADC value from the battery in the initial handshake. When using a tool the value is located in the same position in the message but is sent as a signed integer. When plugged into the charger the battery switches and will continue to send the unsigned version during the initial handshake until plugged into a tool.
+Some of the bits in the first message from the battery are related to the thermistor ADC. The number of bits this occupies and the relationship to temperature is not yet known.
 
-This is an example message. Ignoring the first 0 in the message (which is an artifact from reading the signal incorrectly) this message consists of the blue and green parts with the 11 in-between being constant.
+This is an example message. Ignoring the first 0 in the message (which is an artifact from reading the signal incorrectly) this message consists of the blue and green being parts of the thermistor reading.
 
 <img width="632" height="80" alt="Thermistor" src="https://github.com/user-attachments/assets/9dca8cf3-2a4d-46b2-841a-d3cf22bb603b" />
 
+### Charger Response to Battery
 
-### Thermistor Checksum
-
-There is a checksum that is sent from the charger dependent on the thermistor ADC value which is sent in the initial message from the battery after the reset pulse. If the value does not match what the battery is expecting it prevents charging.
+The charger responds after the first message from the battery. It does some kind of deterministic operation with the 16 bits, without padding, to respond and this could be a checksum. If the charger responds with the correct bits, the battery enters a charging mode, otherwise this state is not entered.
  
 ### Battery Model Identification
 
