@@ -1,6 +1,6 @@
 # Initial Handshake
 
-The charger sends a reset pulse periodically to check if there is a battery connected. If a battery is connected and sees the reset pulse, it then sends back a message containing some information such as battery pack charge current, and a checksum value that is determined by the thermistor reading inside the battery. 
+The charger sends a pulse periodically to initiate communication with a battery. It is a LOW pulse of around 1500 µs and testing shows that this can be between 200 µs - 2000 µs. The battery waits several hundred µs before sending any data back to the charger, this delay likely identifies the battery capacity. After this pulse, the battery responds with data that has been found to have a relationship with both thermistor voltage and pack voltage. The exact conversion is not yet known.
 
 ### Example Charging Start Handshake
 
