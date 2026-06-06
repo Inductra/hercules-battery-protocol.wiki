@@ -8,9 +8,9 @@ The charger sends a pulse periodically to initiate communication with a battery.
 
 The vertically shorter pulses in this image are from the battery and the vertically taller ones are from the charger. There is an initial pulse of around 1500 µs from the charger and the sequence is as follows:
 1. The battery sends 20 bits.
-2. The charger sends 20 bits back.
+2. The charger sends 20 bits.
 3. The battery sends 20 bits.
-4. The battery enters a mode where it sends back charging status.
+4. The battery enters a mode where it sends charging status.
 
 In normal operation the pulse amplitudes for the battery and charger are the same. The above photo was accomplished by placing a resistor in the signal path to the battery, as can be seen below. The yellow alligator clip is the charger connection, the white is the battery, and the black was used to measure the signals on an oscilloscope.
 
