@@ -81,7 +81,7 @@ The table below shows the Unique IDs in microseconds that each battery produces.
 | 4Ah                | 800       | 2                                | 6                           | INR21700-40T   | Samsung    | TRUE      |
 | 5Ah Discontinued   | 450       | 2.5                              | 8                           | INR18650-25R   | Samsung    | FALSE     |
 | 5Ah                | 450       | 2.5                              | 8                           | ISR-18650-2500 | HighStar   | TRUE      |
-| 8Ah                | 1000      | 4                                | 12                          | INR21700-40T   | Samsung    | FALSE     |
+| 8Ah                | 1000      | 4                                | 12                          | INR21700-40T   | Samsung    | TRUE      |
 | 12Ah               | 1200      | 6                                | 18                          | INR21700-40T   | Samsung    | TRUE      |
 
 
